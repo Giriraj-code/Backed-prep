@@ -1,0 +1,23 @@
+{
+  "name": "backed_prep",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Giriraj-code/Backed-prep.git"
+  },
+  "author": "Giriraj",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Giriraj-code/Backed-prep/issues"
+  },
+  "homepage": "https://github.com/Giriraj-code/Backed-prep#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
